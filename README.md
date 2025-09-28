@@ -11,7 +11,7 @@
 ---
 
 ## 📂 Структура проекта
-
+```
 geometry-library/
 │── geometry/
 │   ├── __init__.py         # Инициализация пакета
@@ -24,6 +24,6 @@ geometry-library/
 │── main.py                 # Пример использования
 │── requirements.txt
 │── README.md
-
+```
 ## 📦 Установка
 pip install -r requirements.txt
